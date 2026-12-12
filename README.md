@@ -20,7 +20,7 @@ API (no changes to Roundcube core):
 * **recipient certificate store** (import, save from signed messages, preferred certificate,
   fingerprint-change warning),
 * **trust validation** against an administrator-defined CA bundle, optional SSRF-safe CRL checks,
-* UI in Settings, Compose and message view (Elastic skin), English and Polish translations,
+* UI in Settings, Compose and message view (Elastic skin), English, Polish and European Portuguese translations,
 * CLI diagnostics and master-key tools.
 
 Created and maintained by **[Marek Królikowski (TaKeN)](https://github.com/takenek)**,
